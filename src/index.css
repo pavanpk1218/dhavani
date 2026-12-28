@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #F6F6F6;
+  --bg-soft: #F0F1DE;
+
+  --text-main: #111111;
+  --text-secondary: #45414A;
+  --text-muted: #7B817A;
+
+  --brand-green: #729F10;
+  --brand-dark: #26300F;
+  --brand-secondary: #568129;
+  --brand-brown: #3E1E04;
+  --brand-teal: #16857C;
+
+  --hover-green: #0D775E;
+
+  --border-light: #E0E4DD;
+
+  --white: #FFFFFF;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: Cambria, Georgia, serif;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  max-width: 100%;
+
+  min-height: 100%;
+
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  max-width: 100%;
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+
+  min-width: 0;
+  min-height: 100vh;
+
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+a,
+button,
+[role="button"],
+label,
+select,
+input[type="button"],
+input[type="submit"],
+input[type="checkbox"],
+input[type="radio"] {
+  cursor: pointer;
+}
